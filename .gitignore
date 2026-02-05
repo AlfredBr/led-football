@@ -3,6 +3,7 @@
 *.o
 *.obj
 led_football
+led_football.exe 
 
 # CMake
 build/
