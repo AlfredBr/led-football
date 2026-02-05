@@ -1,0 +1,16 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+led_football
+
+# CMake
+build/
+CMakeCache.txt
+CMakeFiles/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
